@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# SIMULATE_AUDIT
+Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/transaction-methods/simulate
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: tx_json, binary_flag, fee_field, engine_result, meta_field, validated_flag
